@@ -1,0 +1,4 @@
+/radiusforge
+*.test
+*.out
+coverage.out
